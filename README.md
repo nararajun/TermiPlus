@@ -25,7 +25,7 @@
 
 | 버전 | 파일 | 비고 |
 | --- | --- | --- |
-| **v1.0.18** (최신) | [TermiPlus_v1.0.18.apk](https://github.com/nararajun/TermiPlus/releases/latest/download/TermiPlus_v1.0.18.apk) | GitHub Release에서 내려받기 |
+| **v1.0.19** (최신) | [TermiPlus_v1.0.19.apk](https://github.com/nararajun/TermiPlus/releases/latest/download/TermiPlus_v1.0.19.apk) | GitHub Release에서 내려받기 |
 
 - 릴리스 목록: <https://github.com/nararajun/TermiPlus/releases>
 - 요구 사항: **Android 7.0 (API 24) 이상**
@@ -33,10 +33,10 @@
 
 ## 설치 방법 / Installation
 
-1. 위 다운로드 링크를 눌러 `TermiPlus_v1.0.18.apk`를 휴대폰에 저장합니다.
+1. 위 다운로드 링크를 눌러 `TermiPlus_v1.0.19.apk`를 휴대폰에 저장합니다.
 2. 파일을 열면 나오는 안내에 따라 **"알 수 없는 앱 설치"** (출처를 알 수 없는 앱 허용)를 해당 파일 관리자·브라우저에 대해 한 번 허용합니다.
 3. 설치 후 실행하면 바로 호스트를 등록하거나 기기 내 로컬 셸을 열 수 있습니다.
-4. v1.0.17이 설치되어 있다면 그대로 덮어쓰면 됩니다(호스트·키·스니펫 유지). v1.0.16 이하가 설치되어 있다면 **먼저 앱을 삭제한 뒤** 설치해야 합니다. v1.0.17부터 앱 서명 키가 새로 바뀌어 그 이전 버전 위로는 업데이트 설치가 되지 않습니다. 삭제하면 저장된 호스트·SSH 키·스니펫도 함께 지워지므로, 필요한 개인 키는 앱의 키 화면에서 미리 복사해 두세요.
+4. v1.0.17~v1.0.18이 설치되어 있다면 그대로 덮어쓰면 됩니다(호스트·키·스니펫 유지). v1.0.16 이하가 설치되어 있다면 **먼저 앱을 삭제한 뒤** 설치해야 합니다. v1.0.17부터 앱 서명 키가 새로 바뀌어 그 이전 버전 위로는 업데이트 설치가 되지 않습니다. 삭제하면 저장된 호스트·SSH 키·스니펫도 함께 지워지므로, 필요한 개인 키는 앱의 키 화면에서 미리 복사해 두세요.
 
 > 현재 GitHub Releases를 통해 APK로 먼저 배포 중입니다.
 
@@ -108,9 +108,9 @@ TermiPlus는 무료로 배포되며, 개발은 자발적인 후원으로 이어�
 
 The same design extends past Korean. **Japanese (kana input with kanji conversion), Chinese (Pinyin/Zhuyin) and Vietnamese (Telex/VNI)** all need a composing region and a conversion candidate window, and on a physical keyboard they run over the very same `InputConnection` path. Apps that leave the terminal at `TYPE_NULL` give the IME nowhere to compose, so candidates never appear and keystrokes break; TermiPlus treats the terminal as a real text editing surface instead.
 
-**Download:** [TermiPlus_v1.0.18.apk](https://github.com/nararajun/TermiPlus/releases/latest/download/TermiPlus_v1.0.18.apk) (Android 7.0+, ~16.4 MB)
+**Download:** [TermiPlus_v1.0.19.apk](https://github.com/nararajun/TermiPlus/releases/latest/download/TermiPlus_v1.0.19.apk) (Android 7.0+, ~16.4 MB)
 
-**Install:** download the APK on your phone, open it, and allow "install unknown apps" for your browser or file manager when prompted. If v1.0.17 is installed it updates in place. If v1.0.16 or older is installed, uninstall it first: v1.0.17 introduced a new signing key, so those versions cannot be updated over (saved hosts, SSH keys and snippets go with the uninstall — copy any private key you need beforehand).
+**Install:** download the APK on your phone, open it, and allow "install unknown apps" for your browser or file manager when prompted. If v1.0.17 or v1.0.18 is installed it updates in place. If v1.0.16 or older is installed, uninstall it first: v1.0.17 introduced a new signing key, so those versions cannot be updated over (saved hosts, SSH keys and snippets go with the uninstall — copy any private key you need beforehand).
 
 **Keyboard & input**
 - **Full Korean IME (Gboard) compatibility with a physical keyboard** — Korean composition works instead of breaking, fixing the problem common to most cloud terminal apps
